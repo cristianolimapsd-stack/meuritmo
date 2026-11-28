@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meu-ritmo-shell-v57';
+const CACHE_NAME = 'meu-ritmo-shell-v58';
 const SHELL = [
   '/',
   '/index.html',
@@ -49,6 +49,7 @@ self.addEventListener('fetch', (event) => {
     }));
   }
 });
+
 
 
 
