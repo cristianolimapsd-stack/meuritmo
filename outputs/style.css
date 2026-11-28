@@ -428,6 +428,14 @@ label,.field label,.global-search-field,.auth-card label{color:var(--ui-secondar
 @media(max-width:620px){.purchase-list:has(>.wishlist-row){grid-template-columns:minmax(0,1fr);gap:10px}.purchase-list:has(>.wishlist-row)>.wishlist-row{padding:14px}}
 .wishlist-thumb{grid-area:thumb;width:76px;height:76px;object-fit:contain;padding:5px;background:var(--ui-panel);border:1px solid var(--ui-border);border-radius:10px}
 .wishlist-image-preview{display:flex;align-items:center;gap:10px;margin-top:9px;color:var(--ui-secondary);font-size:11px;line-height:1.45}.wishlist-image-preview:empty{display:none}.wishlist-image-preview img{width:72px;height:72px;object-fit:contain;padding:4px;background:var(--ui-raised);border:1px solid var(--ui-border);border-radius:9px}
+.wishlist-priority-summary{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:-3px 0 16px;padding:0 2px 13px;border-bottom:1px solid var(--ui-border)}
+.wishlist-priority-title{font-size:9px;font-weight:700;letter-spacing:1px;color:var(--ui-muted)}
+.wishlist-priority-summary>div{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.wishlist-priority-total{display:inline-flex;align-items:center;gap:7px;color:var(--ui-secondary);font-size:12px}
+.wishlist-priority-total i{width:7px;height:7px;border-radius:50%;background:var(--ui-chart)}
+.wishlist-priority-total strong{margin-left:2px;color:var(--ui-text);font:700 12px Manrope}
+.wishlist-priority-total.priority-alta i{background:#d98673}.wishlist-priority-total.priority-media i{background:#d2aa52}.wishlist-priority-total.priority-baixa i{background:#7ca889}
+@media(max-width:620px){.wishlist-priority-summary{align-items:flex-start;gap:9px;flex-direction:column}.wishlist-priority-summary>div{gap:12px 18px}}
 /* Mantém todas as colunas do quadro com a mesma largura em qualquer viewport */
 .plan-schedule{grid-template-columns:none!important;grid-template-rows:none!important}
 
