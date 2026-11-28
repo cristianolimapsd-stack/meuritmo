@@ -411,16 +411,22 @@ label,.field label,.global-search-field,.auth-card label{color:var(--ui-secondar
 @media(max-width:520px){.goal-list .goal-row{grid-template-columns:28px minmax(0,1fr) auto!important;gap:8px!important;padding:13px 2px!important}.goal-list .goal-symbol{width:26px!important;height:26px!important}.goal-list .goal-row>.row-actions{gap:2px!important}.goal-list .goal-row>.row-actions button{width:28px!important;height:28px!important}}
 /* Lista de desejos em cards lado a lado; lista de compras segue inalterada. */
 .purchase-list:has(>.wishlist-row){display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:14px}
-.purchase-list:has(>.wishlist-row)>.wishlist-row{display:grid!important;grid-template-columns:26px minmax(0,1fr) auto;grid-template-areas:"thumb thumb thumb" "check main main" "check priority price" "check actions actions";align-content:start;align-items:center;gap:12px 10px;min-width:0;min-height:0;padding:16px;background:var(--ui-raised);border:1px solid var(--ui-border);border-radius:14px;box-shadow:var(--shadow)}
+.purchase-list:has(>.wishlist-row)>.wishlist-row{display:grid!important;grid-template-columns:22px minmax(0,1fr) auto auto;grid-template-areas:"check main main main" "check priority price actions";align-content:start;align-items:center;gap:11px 9px;min-width:0;min-height:0;padding:15px;background:var(--ui-raised);border:1px solid var(--ui-border);border-radius:14px;box-shadow:var(--ui-shadow);transition:border-color .18s,transform .18s,box-shadow .18s}
+.purchase-list:has(>.wishlist-row)>.wishlist-row:hover{border-color:var(--ui-chart);transform:translateY(-1px)}
 .purchase-list:has(>.wishlist-row)>.wishlist-row>.check{grid-area:check;align-self:start;margin-top:2px}
 .purchase-list:has(>.wishlist-row)>.wishlist-row>.row-main{grid-area:main;min-width:0;align-self:start}
 .purchase-list:has(>.wishlist-row)>.wishlist-row .row-main strong{display:block;line-height:1.4;overflow-wrap:anywhere}
 .purchase-list:has(>.wishlist-row)>.wishlist-row>.priority-badge{grid-area:priority;justify-self:start}
 .purchase-list:has(>.wishlist-row)>.wishlist-row>.wishlist-price{grid-area:price;justify-self:end;white-space:nowrap}
-.purchase-list:has(>.wishlist-row)>.wishlist-row>.row-actions{grid-area:actions;justify-content:flex-end;gap:6px}
+.purchase-list:has(>.wishlist-row)>.wishlist-row>.row-actions{grid-area:actions;justify-content:flex-end;gap:3px}
+.purchase-list:has(>.wishlist-row)>.wishlist-row>.row-actions button{display:grid;place-items:center;width:27px;height:27px;min-width:27px;padding:0!important;border:0!important;border-radius:7px!important;background:transparent!important;color:var(--ui-secondary)!important;font-size:12px!important;box-shadow:none!important}
+.purchase-list:has(>.wishlist-row)>.wishlist-row>.row-actions button:hover{background:var(--ui-panel)!important;color:var(--ui-text)!important}
+.purchase-list:has(>.wishlist-row)>.wishlist-row>.priority-badge{padding:5px 8px;font-size:10px}
+.purchase-list:has(>.wishlist-row)>.wishlist-row>.wishlist-price{padding:6px 9px;border-radius:8px;background:var(--ui-panel);font-size:14px;font-weight:700}
+.purchase-list:has(>.wishlist-row)>.wishlist-row:has(>.wishlist-thumb){grid-template-columns:22px minmax(0,1fr) auto auto auto;grid-template-areas:"check main main main thumb" "check priority price actions actions";gap:9px 10px}
 @media(max-width:1050px){.purchase-list:has(>.wishlist-row){grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.purchase-list:has(>.wishlist-row){grid-template-columns:minmax(0,1fr);gap:10px}.purchase-list:has(>.wishlist-row)>.wishlist-row{padding:14px}}
-.wishlist-thumb{grid-area:thumb;width:100%;height:145px;object-fit:contain;padding:10px;background:var(--ui-raised);border:1px solid var(--ui-border);border-radius:10px}
+.wishlist-thumb{grid-area:thumb;width:76px;height:76px;object-fit:contain;padding:5px;background:var(--ui-panel);border:1px solid var(--ui-border);border-radius:10px}
 .wishlist-image-preview{display:flex;align-items:center;gap:10px;margin-top:9px;color:var(--ui-secondary);font-size:11px;line-height:1.45}.wishlist-image-preview:empty{display:none}.wishlist-image-preview img{width:72px;height:72px;object-fit:contain;padding:4px;background:var(--ui-raised);border:1px solid var(--ui-border);border-radius:9px}
 /* Mantém todas as colunas do quadro com a mesma largura em qualquer viewport */
 .plan-schedule{grid-template-columns:none!important;grid-template-rows:none!important}
