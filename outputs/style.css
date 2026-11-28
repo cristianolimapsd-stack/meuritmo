@@ -435,6 +435,8 @@ label,.field label,.global-search-field,.auth-card label{color:var(--ui-secondar
 .wishlist-priority-total i{width:7px;height:7px;border-radius:50%;background:var(--ui-chart)}
 .wishlist-priority-total strong{margin-left:2px;color:var(--ui-text);font:700 12px Manrope}
 .wishlist-priority-total.priority-alta i{background:#d98673}.wishlist-priority-total.priority-media i{background:#d2aa52}.wishlist-priority-total.priority-baixa i{background:#7ca889}
+.priority-urgente{background:#fce1dc;color:#9f3027}.wishlist-priority-total.priority-urgente i{background:#bd4a3f}
+html[data-theme="dark"] .priority-urgente{background:#512d2a;color:#ffd8d0}
 @media(max-width:620px){.wishlist-priority-summary{align-items:flex-start;gap:9px;flex-direction:column}.wishlist-priority-summary>div{gap:12px 18px}}
 /* Mantém todas as colunas do quadro com a mesma largura em qualquer viewport */
 .plan-schedule{grid-template-columns:none!important;grid-template-rows:none!important}
