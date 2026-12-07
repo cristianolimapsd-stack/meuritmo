@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meu-ritmo-shell-v63';
+const CACHE_NAME = 'meu-ritmo-shell-v64';
 const SHELL = [
   '/',
   '/index.html',
