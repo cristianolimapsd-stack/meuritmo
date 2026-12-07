@@ -465,3 +465,112 @@ html[data-theme="dark"] .priority-alta{background:#493d1e;color:#f2d58a}
 .trip-packing-check.is-to-buy>span{border-color:#d58b45;background:#d58b45}
 
 .finance-tabs{display:flex;gap:8px;margin:0 0 16px;padding:5px;width:max-content;max-width:100%;background:var(--ui-raised);border:1px solid var(--ui-border);border-radius:12px}.finance-tabs button{border:0;border-radius:8px;padding:10px 15px;background:transparent;color:var(--ui-secondary);font:600 12px 'DM Sans';cursor:pointer}.finance-tabs button.active{background:var(--ui-panel);color:var(--ui-text);box-shadow:var(--ui-shadow)}.finance-month-toolbar{display:flex;align-items:center;gap:8px;margin:0 0 16px}.finance-month-toolbar>strong{margin-left:4px;text-transform:capitalize;color:var(--ui-text);font:600 13px Manrope}.projection-overview{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:14px;padding:22px 24px;background:var(--ui-panel);border:1px solid var(--ui-border);border-radius:13px;color:var(--ui-text);box-shadow:var(--ui-shadow)}.projection-overview h2{margin:6px 0;font:700 21px Manrope;text-transform:capitalize}.projection-overview p,.projection-note{margin:0;color:var(--ui-secondary);font-size:12px}.projection-total{min-width:190px;padding:14px 18px;border-radius:11px;background:var(--ui-raised)}.projection-total small{display:block;color:var(--ui-secondary);font-size:9px;letter-spacing:.12em}.projection-total strong{display:block;margin-top:7px;color:var(--ui-text);font:700 24px Manrope}.projection-panel{padding:20px}.projection-list{display:grid;gap:9px;margin-top:16px}.projection-row{display:flex;align-items:center;gap:13px;min-width:0;padding:13px 15px;background:var(--ui-raised);border:1px solid var(--ui-border);border-radius:11px;color:var(--ui-text)}.projection-row .row-main{min-width:0}.projection-row .row-main strong{color:var(--ui-text)}.projection-row .row-main small{color:var(--ui-secondary)}.projection-value{white-space:nowrap;font:700 14px Manrope;color:var(--ui-text)}.projection-empty{margin-top:16px}.projection-note{margin:12px 3px}.finance-month-toolbar .finance-month-picker{min-width:145px}@media(max-width:760px){.finance-month-toolbar{flex-wrap:wrap}.finance-month-toolbar>strong{width:100%;margin:2px 0 0}.projection-overview{align-items:flex-start;flex-direction:column;padding:18px}.projection-total{width:100%;min-width:0}.projection-row{flex-wrap:wrap;gap:9px}.projection-row .row-main{flex:1 1 calc(100% - 60px)}.projection-row .projection-value{margin-left:48px}.projection-row .row-actions{margin-left:auto}.finance-tabs{width:100%}.finance-tabs button{flex:1}}
+
+/* Mobile and tablet layout: keep every screen inside the viewport. */
+@media(max-width:1024px){
+  .main{min-width:0}
+  .topbar{padding-inline:clamp(14px,3vw,28px);gap:12px}
+  .page-content{width:100%;min-width:0;padding-inline:clamp(16px,3vw,30px)}
+  #content,.page-content>*{min-width:0;max-width:100%}
+  .card,.section-heading,.toolbar,.welcome,.training-panel,.guided-week,.training-exercise-grid{min-width:0}
+  .collection-grid,.training-summary-grid,.training-summary-columns,.training-exercise-grid,.plan-strength-grid,.overview-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .table-scroll,.trip-map-layout,.trip-itinerary-section,.finance-charts-grid{max-width:100%;min-width:0}
+}
+@media(max-width:760px){
+  html,body{width:100%;max-width:100%;overflow-x:hidden}
+  .app-shell,.main{width:100%;min-width:0;max-width:100%;overflow-x:clip}
+  .main{margin:0!important}
+  .topbar{height:auto;min-height:56px;padding:8px 12px;gap:8px}
+  .breadcrumb{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:8px}
+  .breadcrumb span{margin-inline:4px}
+  .top-actions{flex:0 0 auto;gap:5px;min-width:0}
+  .top-actions .cloud-status,.top-actions #today-label{display:none!important}.top-actions .cloud-logout{min-height:32px;padding:4px 6px;font-size:10px}
+  .top-actions .icon-button{width:36px;height:36px;min-width:36px}
+  .top-actions .avatar-small{display:none}
+  .page-content{width:100%;max-width:100%;padding:22px 14px calc(98px + env(safe-area-inset-bottom))}
+  .page-heading{min-width:0;overflow-wrap:anywhere}
+  .page-heading h1{font-size:clamp(23px,7vw,29px);line-height:1.12}
+  .page-heading p{line-height:1.55}
+  .welcome{flex-direction:column;align-items:stretch}
+  .welcome .button{align-self:flex-start;white-space:normal}
+  .toolbar,.section-heading{flex-wrap:wrap;align-items:flex-start}
+  .toolbar>*{max-width:100%;min-width:0}
+  .collection-grid,.training-summary-grid,.training-summary-columns,.training-exercise-grid,.plan-strength-grid,.overview-stats,.lower-grid,.welcome-grid{grid-template-columns:minmax(0,1fr)!important}
+  .training-tabs{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:5px;margin-bottom:14px;overflow:visible}
+  .training-tabs button{width:100%;min-width:0;min-height:42px;padding:9px 7px;font-size:11px;white-space:normal}
+  .training-week-picker{display:grid!important;grid-template-columns:1fr;gap:8px!important;width:100%;margin:12px 0 16px!important}
+  .training-week-options{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important;width:100%}
+  .training-week-options button{min-height:54px;padding:9px 10px;font-size:11px;overflow-wrap:anywhere}
+  .training-sheet-heading{margin:18px 0 12px}
+  .training-sheet-heading h2{font-size:20px;line-height:1.2}
+  .training-sheet-heading p{font-size:11px;line-height:1.55}
+  .training-sheet-card{padding:14px!important;overflow:hidden}
+  .training-sheet-card-head{align-items:flex-start;gap:8px}
+  .training-sheet-card-head>div{min-width:0}
+  .training-sheet-card-head h3{font-size:16px;line-height:1.25;overflow-wrap:anywhere}
+  .training-sheet-card-head p{line-height:1.45}
+  .training-sheet-card-head>.tag{flex:none;white-space:normal;text-align:center}
+  .training-sheet-exercises{display:grid;gap:8px;margin-top:12px}
+  .training-exercise-row{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;align-items:center;gap:7px 10px!important;padding:10px!important;border:1px solid var(--ui-border)!important;border-radius:10px;background:var(--ui-raised)!important;color:var(--ui-text)}
+  .training-exercise-row>strong{grid-column:1/-1;display:flex;align-items:flex-start;gap:8px;min-width:0;color:var(--ui-text);font-size:12px;line-height:1.4}
+  .training-sheet-number{flex:0 0 25px;width:25px;height:25px;display:grid;place-items:center;border-radius:8px;background:var(--ui-soft);color:var(--ui-secondary);font-size:10px}
+  .training-exercise-row>span,.training-exercise-row>small{display:inline-flex;align-items:center;min-height:26px;padding:4px 7px;border-radius:7px;background:var(--ui-soft);color:var(--ui-secondary);font-size:10px}
+  .training-exercise-row>small{justify-self:end}
+  .training-sheet-footer{flex-wrap:wrap;align-items:flex-start;gap:10px;padding-top:12px;margin-top:12px}
+  .training-sheet-actions{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+  .training-sheet-actions .button{min-height:42px;padding:9px 8px;font-size:10px}
+  .guided-day-card>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 8px;padding:13px}
+  .guided-day-date{grid-column:1;grid-row:1;width:auto;min-width:0;font-size:10px}
+  .guided-day-card>summary>strong{grid-column:1;grid-row:2;font-size:14px;line-height:1.3}
+  .guided-day-card>summary>small{grid-column:1;grid-row:3}
+  .guided-day-card>summary>.tag{grid-column:2;grid-row:1/4;align-self:center;margin:0;white-space:normal;text-align:center}
+  .guided-day-card>summary:after{display:none}
+  .guided-day-card[open]>summary:after{display:none}
+  .guided-day-content{padding:0 11px 12px}
+  .guided-selected{min-width:0}
+  .guided-selected h3{font-size:16px}
+  .guided-exercise-list{gap:9px!important}
+  .guided-exercise{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:start!important;gap:9px 7px!important;padding:11px!important;background:var(--ui-raised)!important;border-color:var(--ui-border)!important}
+  .guided-exercise-info{grid-column:1/3!important;grid-row:1!important;align-items:flex-start;gap:9px;min-width:0}
+  .guided-exercise-info strong{font-size:12px;line-height:1.35;color:var(--ui-text)}
+  .guided-exercise-info small{font-size:10px;line-height:1.4;color:var(--ui-secondary)}
+  .guided-exercise-number{width:27px;height:27px;background:var(--ui-soft);color:var(--ui-secondary)}
+  .guided-exercise .guided-done{grid-column:3!important;grid-row:1!important;align-self:start;justify-self:end;min-height:30px}
+  .guided-exercise>label:nth-of-type(2){grid-column:1!important;grid-row:2!important}
+  .guided-exercise>label:nth-of-type(3){grid-column:2!important;grid-row:2!important}
+  .guided-exercise>.guided-rir{grid-column:3!important;grid-row:2!important}
+  .guided-exercise>label:not(.guided-done) span{min-height:24px;margin-bottom:4px!important;font-size:9px!important;line-height:1.25}
+  .guided-exercise input[type=number],.guided-exercise select{height:42px!important;min-height:42px;width:100%;min-width:0;padding:0 8px;font-size:13px}
+  .guided-hint{font-size:10px;line-height:1.55}
+  .guided-bottom-action{position:sticky;bottom:calc(76px + env(safe-area-inset-bottom));z-index:2;padding:8px 0;background:var(--ui-page)}
+  .guided-bottom-action .button{width:100%;min-height:46px}
+  .plan-schedule{grid-auto-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:none!important;overflow:visible!important}
+  .plan-day-summary{min-width:0}
+  .plan-day-chevron{margin-left:auto}
+  .planned-session{min-width:0}
+  .planned-session-copy,.planned-session-actions{min-width:0;max-width:100%}
+  .planned-session-copy p{overflow-wrap:anywhere}
+  .table-scroll{width:100%;overflow-x:auto}
+  .calendar-card,.finance-panel,.trip-itinerary-section{max-width:100%;min-width:0}
+  .trip-itinerary-days.is-list{grid-template-columns:minmax(0,1fr)!important}
+  .trip-map-layout{grid-template-columns:minmax(0,1fr)!important}
+  .trip-map-canvas,.trip-map-canvas .leaflet-container{min-width:0;max-width:100%}
+  .purchase-list:has(>.wishlist-row){grid-template-columns:minmax(0,1fr)!important}
+  .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat-card{min-width:0}
+  .stat-number,.stat-money{overflow-wrap:anywhere}
+}
+@media(max-width:420px){
+  .page-content{padding-inline:11px}
+  .topbar{padding-inline:10px}
+  .top-actions{gap:4px}
+  .top-actions .icon-button{width:34px;height:34px;min-width:34px}
+  .breadcrumb{font-size:7px;letter-spacing:.7px}
+  .training-week-options{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .guided-exercise{gap:8px 5px!important;padding:9px!important}
+  .guided-exercise>label:not(.guided-done) span{font-size:8px!important}
+  .guided-exercise input[type=number],.guided-exercise select{padding-inline:6px;font-size:12px}
+  .training-sheet-actions{grid-template-columns:1fr}
+  .calendar-grid{gap:2px}
+  .calendar-day{min-height:54px;padding:4px;font-size:10px}
+}
