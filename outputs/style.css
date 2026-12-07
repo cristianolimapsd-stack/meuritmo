@@ -639,3 +639,15 @@ html[data-theme="dark"] .overview-quick-actions>button small,html[data-theme="da
 @media(max-width:760px){.guided-exercise-info{display:grid;grid-template-columns:30px 58px minmax(0,1fr);align-items:start;gap:8px}.guided-exercise-info>.guided-exercise-number{grid-column:1;grid-row:1}.guided-exercise-info>.guided-exercise-photo-wrap{grid-column:2;grid-row:1}.guided-exercise-info>.guided-exercise-copy{grid-column:3;grid-row:1}.guided-exercise-photo-wrap .guided-exercise-photo{width:52px;height:52px}.guided-exercise-photo-wrap{flex-basis:52px;width:52px}.training-photo-button{font-size:8px;min-height:28px;padding:3px 4px}}
 @media(max-width:520px){.guided-exercise-info{grid-template-columns:26px 50px minmax(0,1fr);gap:6px}.guided-exercise-info>.guided-exercise-number{width:26px;height:26px}.guided-exercise-photo-wrap,.guided-exercise-photo-wrap .guided-exercise-photo{width:46px;flex-basis:46px}.guided-exercise-photo-wrap .guided-exercise-photo{height:46px}.training-photo-button{font-size:7px;gap:2px;min-height:26px;padding:3px}}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+/* Workout library: select one routine at a time, then log inside it */
+.guided-week{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:14px}
+.guided-week-heading{grid-column:1/-1}
+.guided-day-card{min-width:0}
+.guided-day-card>summary{min-height:84px}
+.guided-day-card[open]{grid-column:1/-1}
+.guided-day-card[open] .guided-day-content{animation:workoutOpen .18s ease-out}
+@keyframes workoutOpen{from{opacity:.7;transform:translateY(-3px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.guided-week{grid-template-columns:minmax(0,1fr);gap:10px}.guided-day-card[open]{grid-column:1}.guided-day-card>summary{min-height:76px}.guided-day-date{width:auto;min-width:0}}
+html[data-theme="dark"] .guided-day-card,html[data-theme="dark"] .guided-day-content,html[data-theme="dark"] .guided-exercise{background:var(--ui-panel);border-color:var(--ui-border);color:var(--ui-text)}
+html[data-theme="dark"] .guided-exercise-info strong,html[data-theme="dark"] .guided-day-card>summary>strong{color:var(--ui-text)}
